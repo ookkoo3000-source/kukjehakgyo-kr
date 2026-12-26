@@ -1,5 +1,5 @@
 /* 국제학교.kr 공통 스크립트 */
-var CHANNEL_PLUGIN_KEY = ""; // 채널톡 플러그인 키 (새 채널 생성 후 입력)
+var CHANNEL_PLUGIN_KEY = "62f44165-8c2a-4b86-a80d-3f7a040d8565"; // 채널톡 플러그인 키 (새 채널 생성 후 입력)
 var FORM_ENDPOINT = "https://formsubmit.co/ajax/ookkoo12@naver.com";
 (function(){
   var b=document.querySelector('.menu-btn'),n=document.querySelector('nav.gnb');
